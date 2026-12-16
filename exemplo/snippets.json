@@ -1,0 +1,93 @@
+{
+  "contexto": {
+    "arquivo": "src/pedido-item.ts",
+    "data": "2026-12-16",
+    "indentacao": "espacos-2",
+    "linguagem": "typescript",
+    "prefixoDigitado": "cl",
+    "selecao": "total",
+    "tags": [
+      "classe",
+      "teste"
+    ]
+  },
+  "snippets": [
+    {
+      "corpo": "export class ${1:$NOME_CLASSE} {\n\t${3|public,private|} ${4:campo} = $TM_SELECTED_TEXT;\n\n\t${2:metodo}(): number {\n\t\treturn this.$4;\n\t}\n}\n$0",
+      "descricao": "Classe nomeada a partir do arquivo, com método e campo",
+      "linguagens": [
+        "typescript",
+        "javascript"
+      ],
+      "nome": "Classe com método",
+      "prefixo": "classe",
+      "tags": [
+        "classe",
+        "oo"
+      ]
+    },
+    {
+      "corpo": "console.log('[$TM_FILENAME_BASE]', ${1:valor});$0",
+      "descricao": "Console.log etiquetado com o arquivo",
+      "linguagens": [],
+      "nome": "Log com contexto",
+      "prefixo": "log",
+      "tags": [
+        "debug"
+      ]
+    },
+    {
+      "corpo": "def ${1:nome}(${2:arg}: int) -> int:\n\t\"\"\"${3:O que ela faz.}\"\"\"\n\treturn $2$0",
+      "descricao": "Função tipada com docstring curta",
+      "linguagens": [
+        "python"
+      ],
+      "nome": "Função Python com docstring",
+      "prefixo": "def",
+      "tags": [
+        "funcao"
+      ]
+    },
+    {
+      "corpo": "#[test]\nfn ${1:comportamento}() {\n\tlet resultado = ${2:chamada}();\n\tassert_eq!(resultado, ${3:esperado});\n}$0",
+      "descricao": "Teste unitário com arrange/act/assert",
+      "linguagens": [
+        "rust"
+      ],
+      "nome": "Teste Rust",
+      "prefixo": "teste",
+      "tags": [
+        "teste"
+      ]
+    },
+    {
+      "corpo": "// $TM_FILENAME — gerado em $DATA\n// TODO: ${1:descrever o módulo}\n$0",
+      "descricao": "Comentário com arquivo e data de referência",
+      "linguagens": [
+        "typescript"
+      ],
+      "nome": "Cabeçalho de arquivo",
+      "prefixo": "cabecalho",
+      "tags": [
+        "classe",
+        "docs"
+      ]
+    },
+    {
+      "corpo": "class $1 { dono = $USUARIO_SECRETO; }",
+      "descricao": "Exemplo com problemas: prefixo repetido e variável inventada",
+      "linguagens": [
+        "typescript"
+      ],
+      "nome": "Retalho quebrado",
+      "prefixo": "classe",
+      "tags": [
+        "classe"
+      ]
+    }
+  ],
+  "valores": {
+    "2": "calcularTotal",
+    "3": "private"
+  }
+}
