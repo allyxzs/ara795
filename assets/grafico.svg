@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="760" height="400" fill="#f3e9d2"/>
+<text x="28" y="40" font-family="monospace" font-size="20" fill="#4a3520">ARA 795 — colcha de snippets (demo)</text>
+<text x="28" y="64" font-family="monospace" font-size="13" fill="#8a7358">typescript em src/pedido-item.ts · 6 retalhos na ordem recomendada</text>
+<rect x="28" y="88" width="224" height="124" rx="8" fill="#e63946"/>
+<rect x="36" y="96" width="208" height="108" rx="6" fill="none" stroke="#fff8ec" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="46" y="126" font-family="monospace" font-size="15" fill="#fff8ec">Classe com método</text>
+<text x="46" y="150" font-family="monospace" font-size="12.5" fill="#fff8ec">prefixo 'classe' · 90 pts</text>
+<text x="46" y="174" font-family="monospace" font-size="12.5" fill="#fff8ec">4 placeholder(s) · 0 aviso(s)</text>
+<rect x="268" y="88" width="224" height="124" rx="8" fill="#f4a261"/>
+<rect x="276" y="96" width="208" height="108" rx="6" fill="none" stroke="#fff8ec" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="286" y="126" font-family="monospace" font-size="15" fill="#fff8ec">Retalho quebrado</text>
+<text x="286" y="150" font-family="monospace" font-size="12.5" fill="#fff8ec">prefixo 'classe' · 90 pts</text>
+<text x="286" y="174" font-family="monospace" font-size="12.5" fill="#fff8ec">1 placeholder(s) · 4 aviso(s)</text>
+<rect x="508" y="88" width="224" height="124" rx="8" fill="#2a9d8f"/>
+<rect x="516" y="96" width="208" height="108" rx="6" fill="none" stroke="#fff8ec" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="526" y="126" font-family="monospace" font-size="15" fill="#fff8ec">Cabeçalho de arquivo</text>
+<text x="526" y="150" font-family="monospace" font-size="12.5" fill="#fff8ec">prefixo 'cabecalho' · 60 pts</text>
+<text x="526" y="174" font-family="monospace" font-size="12.5" fill="#fff8ec">1 placeholder(s) · 0 aviso(s)</text>
+<rect x="28" y="228" width="224" height="124" rx="8" fill="#4361ee"/>
+<rect x="36" y="236" width="208" height="108" rx="6" fill="none" stroke="#fff8ec" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="46" y="266" font-family="monospace" font-size="15" fill="#fff8ec">Log com contexto</text>
+<text x="46" y="290" font-family="monospace" font-size="12.5" fill="#fff8ec">prefixo 'log' · 10 pts</text>
+<text x="46" y="314" font-family="monospace" font-size="12.5" fill="#fff8ec">1 placeholder(s) · 0 aviso(s)</text>
+<rect x="268" y="228" width="224" height="124" rx="8" fill="#9b5de5"/>
+<rect x="276" y="236" width="208" height="108" rx="6" fill="none" stroke="#fff8ec" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="286" y="266" font-family="monospace" font-size="15" fill="#fff8ec">Teste Rust</text>
+<text x="286" y="290" font-family="monospace" font-size="12.5" fill="#fff8ec">prefixo 'teste' · 10 pts</text>
+<text x="286" y="314" font-family="monospace" font-size="12.5" fill="#fff8ec">3 placeholder(s) · 0 aviso(s)</text>
+<rect x="508" y="228" width="224" height="124" rx="8" fill="#e9c46a"/>
+<rect x="516" y="236" width="208" height="108" rx="6" fill="none" stroke="#fff8ec" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="526" y="266" font-family="monospace" font-size="15" fill="#fff8ec">Função Python com docstring</text>
+<text x="526" y="290" font-family="monospace" font-size="12.5" fill="#fff8ec">prefixo 'def' · 0 pts</text>
+<text x="526" y="314" font-family="monospace" font-size="12.5" fill="#fff8ec">3 placeholder(s) · 0 aviso(s)</text>
+<text x="28" y="384" font-family="monospace" font-size="12" fill="#8a7358">costura tracejada = placeholders que se adaptam ao contexto</text>
+</svg>
