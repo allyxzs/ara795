@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir demo, CLI e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara795
+          ./bin/ara795 demo
+          ./bin/ara795 expandir exemplo/snippets.json
+          ./bin/ara795 grafico /tmp/ara795-grafico.svg
+          diff assets/grafico.svg /tmp/ara795-grafico.svg
